@@ -14,8 +14,6 @@
 
 Concord-AI is an **Autonomous Payment Operations Workstation & AI Teammate** designed to resolve ambiguous UPI payment exceptions (e.g. *"₹2,400 was debited from my account, but the beneficiary didn't receive the money"*).
 
-Instead of relying solely on static status checking or unconstrained LLMs, Concord-AI combines **LLM natural language & multi-system evidence interpretation** with **deterministic RBI Policy Gates and Action Idempotency Guardrails**.
-
 ---
 
 ## Core Product Principle
